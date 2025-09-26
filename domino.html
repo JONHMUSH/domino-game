@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Jogo de Dominó</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div id="menu">
+    <h1>Jogo de Dominó</h1>
+    <button id="botao-iniciar">Iniciar</button>
+    <div id="opcoes-bot" style="display: none;">
+      <p>Escolha número de bots:</p>
+      <button class="botao-bots" data-bots="1">1 Bot</button>
+      <button class="botao-bots" data-bots="2">2 Bots</button>
+      <button class="botao-bots" data-bots="3">3 Bots</button>
+    </div>
+  </div>
+
+  <div id="jogo" style="display: none;">
+    <div id="area-bot-cima" class="area-bot">
+      <h3>Pombal</h3>
+      <div id="mao-bot-0" class="mao-bot"></div>
+    </div>
+
+    <div id="mesa-e-bots-laterais">
+      <div id="area-bot-esquerda" class="area-bot">
+        <h3>Alex</h3>
+        <div id="mao-bot-1" class="mao-bot"></div>
+      </div>
+
+      <div id="area-mesa">
+        <h2>Mesa de Jogo</h2>
+        <div id="tabuleiro"></div>
+      </div>
+
+      <div id="area-bot-direita" class="area-bot">
+        <h3>Guizin</h3>
+        <div id="mao-bot-2" class="mao-bot"></div>
+      </div>
+    </div>
+
+    <div id="mao-jogador-area">
+      <h3>Suas Peças</h3>
+      <div id="mao-jogador"></div>
+    </div>
+
+    <div id="area-mensagens">
+      <div id="mensagens"></div>
+      <button id="botao-reiniciar" style="display: none;">Reiniciar Jogo</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
